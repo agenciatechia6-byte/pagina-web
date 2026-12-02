@@ -38,8 +38,14 @@
   },
   "club": {
     "title": "Club WestSide · Subscripció mensual",
-    "lead": "El teu tall sempre al dia, sense pensar-hi cada mes. Entra al Club i despreocupa't.",
-    "cta": "Subscriu-t'hi"
+    "price": "45 €",
+    "period": "al mes",
+    "lead": "Talls il·limitats de dilluns a dijous. Si passes per la barberia més d'un cop al mes, ja et surt a compte des del primer.",
+    "perk1": "Talls il·limitats",
+    "perk2": "De dilluns a dijous",
+    "perk3": "Ús personal",
+    "cta": "Subscriu-t'hi",
+    "fine": "Servei intransferible. Pagament mensual, fins que el cancel·lis."
   },
   "about": {
     "title": "Nosaltres",

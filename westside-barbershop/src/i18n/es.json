@@ -38,8 +38,14 @@
   },
   "club": {
     "title": "Club WestSide · Suscripción mensual",
-    "lead": "Tu corte siempre al día, sin pensar en ello cada mes. Entra en el Club y despreocúpate.",
-    "cta": "Suscríbete"
+    "price": "45 €",
+    "period": "al mes",
+    "lead": "Cortes ilimitados de lunes a jueves. Si pasas por la barbería más de una vez al mes, te sale a cuenta desde el primero.",
+    "perk1": "Cortes ilimitados",
+    "perk2": "De lunes a jueves",
+    "perk3": "Uso personal",
+    "cta": "Suscríbete",
+    "fine": "Servicio intransferible. Pago mensual, hasta que lo canceles."
   },
   "about": {
     "title": "Nosotros",
