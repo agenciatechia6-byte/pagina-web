@@ -52,7 +52,7 @@ body {
 
 /* CTA compacto del nav (solo escritorio) */
 .btn-nav-cta {
-  @apply hidden min-h-10 items-center rounded-full bg-paper px-5 text-xs font-semibold uppercase tracking-wide text-ink transition-transform duration-200 hover:scale-105 md:inline-flex;
+  @apply hidden min-h-10 items-center rounded-full bg-paper px-5 text-xs font-semibold uppercase tracking-wide text-ink transition-transform duration-200 hover:scale-105 lg:inline-flex;
 }
 
 /* Pulso sutil del botón flotante de WhatsApp */
@@ -83,6 +83,27 @@ body {
 }
 .card-review {
   @apply rounded-xl border border-line bg-surface2 p-6;
+}
+
+/* ============ Club (suscripción mensual) ============ */
+/* Invertimos ink/paper: con una paleta de dos colores, el contraste invertido
+   es lo que más llama la atención sin inventar un color nuevo. */
+.club-panel {
+  @apply rounded-2xl border border-paper bg-paper px-6 py-14 text-center text-ink sm:px-10 sm:py-20;
+}
+/* El foco global es blanco: sobre el panel claro sería invisible. */
+.club-panel :focus-visible {
+  outline-color: var(--color-ink);
+}
+.club-title {
+  @apply mx-auto max-w-4xl font-display text-[clamp(1.9rem,6.5vw,4.25rem)] uppercase leading-[0.95] tracking-tight;
+  text-wrap: balance;
+}
+.club-lead {
+  @apply mx-auto mt-5 max-w-md text-base leading-relaxed text-ink/70 sm:text-lg;
+}
+.btn-club {
+  @apply mt-9 inline-flex min-h-14 max-w-full items-center justify-center rounded-full bg-ink px-10 text-base font-semibold uppercase tracking-wide text-paper transition-transform duration-200 hover:scale-[1.04] active:scale-95 sm:px-14;
 }
 
 /* ============ Equipo (tarjetas monograma) ============ */
@@ -168,8 +189,8 @@ body {
 }
 /* En escritorio no hay hamburguesa ni panel: el nav completo vive en la barra.
    (Este media query gana a display:grid/flex de las clases de componente, que
-   por orden de cascada anulaban la utilidad md:hidden.) */
-@media (min-width: 768px) {
+   por orden de cascada anulaban la utilidad lg:hidden.) */
+@media (min-width: 1024px) {
   .nav-toggle,
   .nav-mobile { display: none; }
 }
@@ -451,7 +472,7 @@ body {
   .hero-depth img { transform: none; }
   .ws-word, .ws-cta { opacity: 1 !important; transform: none !important; transition: none !important; }
   [data-clip] { clip-path: none !important; transition: none !important; }
-  .btn-primary, .card-service, .gallery-img { transition: none; }
+  .btn-primary, .btn-club, .card-service, .gallery-img { transition: none; }
   .reel-frame { animation: none; }
   .float-shape::before { animation: none; }
   .tl-end.active { animation: none; opacity: 0.7; }

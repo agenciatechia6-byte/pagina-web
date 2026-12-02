@@ -4,6 +4,7 @@
   },
   "nav": {
     "services": "Serveis",
+    "club": "Club",
     "about": "Nosaltres",
     "team": "Equip",
     "work": "Feines",
@@ -15,7 +16,7 @@
     "title": "El tall que et defineix",
     "subtitle": "Barberia a Lleida · Reserva la teva cita en un minut per WhatsApp",
     "ctaPrimary": "Reserva la teva cita",
-    "ctaSecondary": "Descobreix el teu estil",
+    "ctaSecondary": "Uneix-te al Club",
     "reelPoster": "Veure el reel",
     "reelFallback": "No es veu el vídeo? Obre'l a Instagram"
   },
@@ -34,6 +35,11 @@
     "free": "Gratis",
     "freeNote": "Llegim el teu rostre, el teu cabell i el teu rotllo abans de tocar la màquina.",
     "cta": "Reserva la teva cita per WhatsApp"
+  },
+  "club": {
+    "title": "Club WestSide · Subscripció mensual",
+    "lead": "El teu tall sempre al dia, sense pensar-hi cada mes. Entra al Club i despreocupa't.",
+    "cta": "Subscriu-t'hi"
   },
   "about": {
     "title": "Nosaltres",

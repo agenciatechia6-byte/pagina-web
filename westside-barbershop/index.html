@@ -81,8 +81,9 @@
       <!-- [PENDIENTE: archivo del logo — de momento, texto] -->
       <a href="#hero" class="font-display text-xl tracking-tight" aria-label="WESTSIDE, inicio">WESTSIDE</a>
 
-      <nav class="ml-auto hidden items-center gap-5 text-sm text-paper/70 md:flex lg:gap-6" aria-label="Secciones">
+      <nav class="ml-auto hidden items-center gap-5 text-sm text-paper/70 lg:flex lg:gap-6" aria-label="Secciones">
         <a class="transition-colors hover:text-paper" href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a class="transition-colors hover:text-paper" href="#club" data-i18n="nav.club">Club</a>
         <a class="transition-colors hover:text-paper" href="#nosotros" data-i18n="nav.about">Nosotros</a>
         <a class="transition-colors hover:text-paper" href="#equipo" data-i18n="nav.team">Equipo</a>
         <a class="transition-colors hover:text-paper" href="#trabajos" data-i18n="nav.work">Trabajos</a>
@@ -91,14 +92,14 @@
       </nav>
 
       <!-- Selector de idioma -->
-      <div class="ml-auto hidden items-center gap-1 text-sm md:ml-4 md:flex" role="group" aria-label="Idioma">
+      <div class="ml-auto hidden items-center gap-1 text-sm lg:ml-4 lg:flex" role="group" aria-label="Idioma">
         <button data-lang="es" class="lang-btn min-h-11 min-w-11 rounded px-2 font-semibold" aria-pressed="true">ES</button>
         <span class="text-paper/30">|</span>
         <button data-lang="ca" class="lang-btn min-h-11 min-w-11 rounded px-2 font-semibold text-paper/50" aria-pressed="false">CA</button>
       </div>
 
       <a href="https://www.instagram.com/westside_barbershop.es/" target="_blank" rel="noopener"
-         class="hidden min-h-11 min-w-11 place-items-center text-paper/70 transition-colors hover:text-paper md:grid" aria-label="Instagram de WestSide">
+         class="hidden min-h-11 min-w-11 place-items-center text-paper/70 transition-colors hover:text-paper lg:grid" aria-label="Instagram de WestSide">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
           <rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
         </svg>
@@ -107,15 +108,16 @@
       <a data-wa href="#" class="btn-nav-cta" data-i18n="nav.book">Reserva</a>
 
       <!-- Hamburguesa: solo móvil -->
-      <button id="navToggle" type="button" class="nav-toggle md:hidden"
+      <button id="navToggle" type="button" class="nav-toggle lg:hidden"
               aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menú">
         <span class="nav-toggle-bars" aria-hidden="true"></span>
       </button>
     </div>
 
     <!-- Menú desplegable móvil -->
-    <nav id="mobileMenu" class="nav-mobile md:hidden" aria-label="Menú" hidden>
+    <nav id="mobileMenu" class="nav-mobile lg:hidden" aria-label="Menú" hidden>
       <a href="#servicios" class="nav-mobile-link" data-i18n="nav.services">Servicios</a>
+      <a href="#club" class="nav-mobile-link" data-i18n="nav.club">Club</a>
       <a href="#nosotros" class="nav-mobile-link" data-i18n="nav.about">Nosotros</a>
       <a href="#equipo" class="nav-mobile-link" data-i18n="nav.team">Equipo</a>
       <a href="#trabajos" class="nav-mobile-link" data-i18n="nav.work">Trabajos</a>
@@ -170,8 +172,8 @@
           </p>
           <div class="mt-8 flex flex-col gap-3 sm:flex-row">
             <a data-wa class="btn-primary" href="#" data-i18n="hero.ctaPrimary">Reserva tu cita</a>
-            <a class="btn-outline" href="https://www.instagram.com/westside_barbershop.es/" target="_blank" rel="noopener" data-i18n="hero.ctaSecondary">
-              Descubre tu estilo
+            <a class="btn-outline" href="#club" data-i18n="hero.ctaSecondary">
+              Únete al Club
             </a>
           </div>
         </div>
@@ -255,6 +257,22 @@
       <img src="assets/img/hero/hero-05.webp" alt="Figura decorativa bajo el lema The World Is Yours"
            loading="lazy" width="1800" height="2396" data-reveal="rise" data-reveal-delay="90"
            class="h-52 w-full rounded-xl border border-line object-cover md:h-80" />
+    </div>
+  </section>
+
+  <!-- ================= CLUB · SUSCRIPCIÓN MENSUAL =================
+       Panel invertido (fondo paper sobre la página ink): es el contraste más
+       fuerte posible sin salirse de la paleta, así que destaca sobre el resto
+       sin introducir colores nuevos. No va a sangre para que la línea de
+       trazado, que es blanca y corre por el canalón, siga viéndose. -->
+  <section id="club" class="mx-auto max-w-[1200px] scroll-mt-20 px-5 py-24">
+    <div class="club-panel" data-reveal="zoom">
+      <h2 class="club-title" data-i18n="club.title">Club WestSide · Suscripción mensual</h2>
+      <p class="club-lead" data-i18n="club.lead">
+        Tu corte siempre al día, sin pensar en ello cada mes. Entra en el Club y despreocúpate.
+      </p>
+      <a class="btn-club" href="https://buy.stripe.com/aFa7sEfewfpi0Kz0ApaAw02"
+         target="_blank" rel="noopener noreferrer" data-i18n="club.cta">Suscríbete</a>
     </div>
   </section>
 
