@@ -4,7 +4,7 @@
   },
   "nav": {
     "services": "Servicios",
-    "club": "Club",
+    "premium": "Premium",
     "about": "Nosotros",
     "team": "Equipo",
     "work": "Trabajos",
@@ -16,7 +16,7 @@
     "title": "El corte que te define",
     "subtitle": "Barbería en Lleida · Reserva tu cita en un minuto por WhatsApp",
     "ctaPrimary": "Reserva tu cita",
-    "ctaSecondary": "Únete al Club",
+    "ctaSecondary": "Hazte Premium",
     "reelPoster": "Ver el reel",
     "reelFallback": "¿No se ve el vídeo? Ábrelo en Instagram"
   },
@@ -36,8 +36,8 @@
     "freeNote": "Leemos tu rostro, tu pelo y tu rollo antes de tocar la máquina.",
     "cta": "Reserva tu cita por WhatsApp"
   },
-  "club": {
-    "title": "Club WestSide · Suscripción mensual",
+  "premium": {
+    "title": "WestSide Premium · Suscripción mensual",
     "price": "45 €",
     "period": "al mes",
     "lead": "Cortes ilimitados de lunes a jueves.",

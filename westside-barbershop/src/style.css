@@ -85,45 +85,45 @@ body {
   @apply rounded-xl border border-line bg-surface2 p-6;
 }
 
-/* ============ Club (suscripción mensual) ============ */
+/* ============ WestSide Premium (suscripción mensual) ============ */
 /* Invertimos ink/paper: con una paleta de dos colores, el contraste invertido
    es lo que más llama la atención sin inventar un color nuevo. */
-.club-panel {
+.premium-panel {
   @apply rounded-2xl border border-paper bg-paper px-6 py-14 text-center text-ink sm:px-10 sm:py-20;
 }
 /* El foco global es blanco: sobre el panel claro sería invisible. */
-.club-panel :focus-visible {
+.premium-panel :focus-visible {
   outline-color: var(--color-ink);
 }
-.club-title {
+.premium-title {
   @apply mx-auto max-w-4xl font-display text-[clamp(1.9rem,6.5vw,4.25rem)] uppercase leading-[0.95] tracking-tight;
   text-wrap: balance;
 }
 /* El precio es el gancho: mismo tratamiento que los precios de Servicios
    (font-display), pero a tamaño de titular. */
-.club-price {
+.premium-price {
   @apply mt-7 flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1;
 }
-.club-amount {
+.premium-amount {
   @apply font-display text-[clamp(3.25rem,13vw,6.5rem)] leading-none tracking-tight;
 }
-.club-period {
+.premium-period {
   @apply text-sm font-semibold uppercase tracking-widest text-ink/60;
 }
-.club-lead {
+.premium-lead {
   @apply mx-auto mt-6 max-w-md text-base leading-relaxed text-ink/70 sm:text-lg;
 }
-.club-perks {
+.premium-perks {
   @apply mx-auto mt-7 flex max-w-lg flex-wrap justify-center gap-2;
 }
-.club-perk {
+.premium-perk {
   @apply rounded-full border border-ink/25 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-ink/70;
 }
 /* Letra pequeña: opacidad mínima /60 para que mantenga contraste AA. */
-.club-fine {
+.premium-fine {
   @apply mx-auto mt-6 max-w-sm text-xs leading-relaxed text-ink/60;
 }
-.btn-club {
+.btn-premium {
   @apply mt-9 inline-flex min-h-14 max-w-full items-center justify-center rounded-full bg-ink px-10 text-base font-semibold uppercase tracking-wide text-paper transition-transform duration-200 hover:scale-[1.04] active:scale-95 sm:px-14;
 }
 
@@ -493,7 +493,7 @@ body {
   .hero-depth img { transform: none; }
   .ws-word, .ws-cta { opacity: 1 !important; transform: none !important; transition: none !important; }
   [data-clip] { clip-path: none !important; transition: none !important; }
-  .btn-primary, .btn-club, .card-service, .gallery-img { transition: none; }
+  .btn-primary, .btn-premium, .card-service, .gallery-img { transition: none; }
   .reel-frame { animation: none; }
   .float-shape::before { animation: none; }
   .tl-end.active { animation: none; opacity: 0.7; }
