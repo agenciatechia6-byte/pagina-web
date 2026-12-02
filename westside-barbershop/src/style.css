@@ -127,6 +127,23 @@ body {
   @apply mt-9 inline-flex min-h-14 max-w-full items-center justify-center rounded-full bg-ink px-10 text-base font-semibold uppercase tracking-wide text-paper transition-transform duration-200 hover:scale-[1.04] active:scale-95 sm:px-14;
 }
 
+/* ============ Reserva desde la app (QR) ============ */
+.app-card {
+  @apply flex flex-col items-center gap-8 rounded-2xl border border-line bg-surface p-7 text-center transition-colors duration-300 hover:border-paper/40 sm:p-10 md:flex-row md:items-center md:justify-between md:gap-12 md:text-left;
+}
+.app-card-body { @apply min-w-0 flex-1; }
+.app-title { @apply font-display text-[clamp(1.9rem,5.5vw,3.25rem)] uppercase leading-none tracking-tight; }
+.app-lead { @apply mt-4 max-w-md text-base leading-relaxed text-paper/70 md:text-lg; }
+.app-cta { @apply mt-7; }
+/* El QR necesita fondo blanco y margen blanco alrededor para que cualquier
+   lector lo encuentre; por eso va en su propia tarjeta clara. */
+.app-qr {
+  @apply shrink-0 rounded-xl bg-white p-3;
+}
+.app-qr img {
+  @apply block h-auto w-40 sm:w-48;
+}
+
 /* ============ Equipo (tarjetas monograma) ============ */
 .team-card {
   @apply flex flex-col gap-5 rounded-xl border border-line bg-surface p-7 transition-colors duration-300 hover:border-paper/40 sm:flex-row sm:items-start;

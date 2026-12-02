@@ -291,6 +291,28 @@
     </div>
   </section>
 
+  <!-- ================= RESERVA DESDE LA APP =================
+       El QR es un SVG propio en public/img (no depende de ningún servicio
+       externo) y va sobre blanco con margen blanco, que es la zona de
+       silencio que necesitan los lectores para encontrarlo. -->
+  <section id="app" class="mx-auto max-w-[1200px] scroll-mt-20 px-5 pb-24">
+    <div class="app-card" data-reveal="rise">
+      <div class="app-card-body">
+        <h2 class="app-title" data-i18n="app.title">Reserva desde la app</h2>
+        <p class="app-lead" data-i18n="app.lead">
+          Escanea el QR o pulsa el botón para elegir barbero, día y hora.
+        </p>
+        <a class="btn-primary app-cta" href="https://yeasy.io/commerce/west-side-barber-shop"
+           target="_blank" rel="noopener noreferrer" data-i18n="app.cta">Abrir la app</a>
+      </div>
+
+      <div class="app-qr">
+        <img src="img/qr-yeasy.svg" width="320" height="320" loading="lazy"
+             alt="Código QR que abre la página de reservas de WestSide en Yeasy" />
+      </div>
+    </div>
+  </section>
+
   <!-- ================= NOSOTROS ================= -->
   <!-- Escena sticky tipo Apple: en desktop la sección se queda fija mientras
        las frases aparecen palabra a palabra al ritmo del scroll. En móvil y

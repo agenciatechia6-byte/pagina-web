@@ -47,6 +47,11 @@
     "cta": "Subscriu-t'hi",
     "fine": "Servei intransferible. Pagament mensual, fins que el cancel·lis."
   },
+  "app": {
+    "title": "Reserva des de l'app",
+    "lead": "Escaneja el QR o prem el botó per triar barber, dia i hora.",
+    "cta": "Obrir l'app"
+  },
   "about": {
     "title": "Nosaltres",
     "line1": "El tall és ofici, no tràmit.",

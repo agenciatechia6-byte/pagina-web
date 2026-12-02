@@ -47,6 +47,11 @@
     "cta": "Suscríbete",
     "fine": "Servicio intransferible. Pago mensual, hasta que lo canceles."
   },
+  "app": {
+    "title": "Reserva desde la app",
+    "lead": "Escanea el QR o pulsa el botón para elegir barbero, día y hora.",
+    "cta": "Abrir la app"
+  },
   "about": {
     "title": "Nosotros",
     "line1": "El corte es oficio, no trámite.",
