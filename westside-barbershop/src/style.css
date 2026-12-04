@@ -73,6 +73,11 @@ body {
 .btn-primary {
   @apply inline-flex min-h-12 items-center justify-center rounded-full bg-paper px-7 text-sm font-semibold uppercase tracking-wide text-ink transition-transform duration-200 hover:scale-[1.03] active:scale-95;
 }
+/* Botón principal de la portada. Clase propia, no un modificador de
+   .btn-primary, para que destacar aquí no pueda afectar a los demás botones. */
+.btn-hero {
+  @apply inline-flex min-h-14 items-center justify-center rounded-full bg-paper px-9 text-base font-semibold uppercase tracking-wide text-ink shadow-[0_12px_44px_rgba(250,250,250,0.28)] transition-transform duration-200 hover:scale-[1.04] active:scale-95 sm:min-h-16 sm:px-12 sm:text-lg;
+}
 .btn-outline {
   @apply inline-flex min-h-12 items-center justify-center rounded-full border border-paper/40 px-7 text-sm font-semibold uppercase tracking-wide text-paper transition-colors duration-200 hover:border-paper hover:bg-paper/5;
 }
@@ -510,7 +515,7 @@ body {
   .hero-depth img { transform: none; }
   .ws-word, .ws-cta { opacity: 1 !important; transform: none !important; transition: none !important; }
   [data-clip] { clip-path: none !important; transition: none !important; }
-  .btn-primary, .btn-premium, .card-service, .gallery-img { transition: none; }
+  .btn-primary, .btn-hero, .btn-premium, .card-service, .gallery-img { transition: none; }
   .reel-frame { animation: none; }
   .float-shape::before { animation: none; }
   .tl-end.active { animation: none; opacity: 0.7; }
