@@ -93,7 +93,7 @@ const TILT = {
 export function initTiltCards() {
   if (prefersReducedMotion || !window.matchMedia("(hover: hover)").matches) return;
 
-  document.querySelectorAll(".card-service, .gallery-img, .card-review").forEach((card) => {
+  document.querySelectorAll(".card-service, .gallery-img, .card-review, .member-card").forEach((card) => {
     card.addEventListener("pointerenter", () => {
       card.style.willChange = "transform"; // solo mientras se anima
       card.style.transition = "transform 80ms linear"; // seguimiento ágil del cursor

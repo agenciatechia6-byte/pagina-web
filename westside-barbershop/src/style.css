@@ -109,6 +109,34 @@ body {
   @apply mt-4 max-w-sm text-xs leading-relaxed text-paper/55;
 }
 
+/* ============ Tarjeta de socio Premium ============ */
+/* Hecha solo con CSS y SVG: ni fotos ni recursos externos. Proporción de
+   tarjeta de crédito, y en móvil más pequeña y centrada. */
+.member-card {
+  @apply relative isolate mx-auto flex aspect-[1.586] w-full max-w-[270px] flex-col justify-between overflow-hidden rounded-2xl border border-line bg-ink p-5 shadow-[0_24px_70px_rgba(0,0,0,0.55)] sm:max-w-[330px] sm:p-6 lg:mx-0 lg:max-w-none;
+}
+/* Brillo suave que cruza la tarjeta. */
+.member-card::after {
+  content: "";
+  position: absolute;
+  inset: -40% -60%;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 42%, rgba(250, 250, 250, 0.14) 50%, transparent 58%);
+  transform: translateX(-60%);
+  animation: memberShine 7s ease-in-out infinite;
+}
+@keyframes memberShine {
+  0%, 60% { transform: translateX(-60%); }
+  85%, 100% { transform: translateX(60%); }
+}
+.member-pole { @apply relative z-10 h-8 w-8 text-paper/65 sm:h-9 sm:w-9; }
+.member-id { @apply relative z-10 flex flex-col; }
+.member-brand { @apply font-display text-[clamp(1.5rem,5vw,2.15rem)] uppercase leading-none tracking-tight text-paper; }
+.member-tier { @apply mt-2 text-[0.62rem] font-semibold uppercase tracking-[0.4em] text-paper/60 sm:text-[0.68rem]; }
+/* La navaja es decoración de fondo: queda bajo el texto. */
+.member-razor { @apply pointer-events-none absolute -right-4 bottom-3 z-0 w-[62%] text-paper/15 sm:w-[58%]; }
+
 /* ============ Reserva desde la app (QR) ============ */
 .app-card {
   @apply flex flex-col items-center gap-8 rounded-2xl border border-line bg-surface p-7 text-center transition-colors duration-300 hover:border-paper/40 sm:p-10 md:flex-row md:items-center md:justify-between md:gap-12 md:text-left;
@@ -494,6 +522,7 @@ body {
   [data-clip] { clip-path: none !important; transition: none !important; }
   .btn-primary, .btn-hero, .btn-premium, .card-service, .gallery-img { transition: none; }
   .reel-frame { animation: none; }
+  .member-card::after { animation: none; opacity: 0; }
   .float-shape::before { animation: none; }
   .tl-end.active { animation: none; opacity: 0.7; }
   .wa-float::after { animation: none; opacity: 0; }

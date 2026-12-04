@@ -236,10 +236,36 @@
               <p class="premium-fine" data-i18n="premium.fine">Suscripción mensual. Verás el precio y las condiciones antes de pagar.</p>
             </div>
           </div>
-          <!-- El equipo en accion -->
-          <img src="assets/img/hero/hero-02.webp" alt="Barbero de WestSide dando el acabado a un corte"
-               loading="lazy" width="1800" height="2396" data-reveal="tilt"
-               class="hidden rounded-2xl border border-line object-cover shadow-[0_24px_70px_rgba(0,0,0,0.55)] lg:block" />
+          <!-- Tarjeta de socio: SVG y CSS, sin imágenes. En móvil va encima del
+               texto (order-first) y más pequeña. -->
+          <div class="member-card order-first lg:order-none" data-reveal="tilt"
+               role="img" aria-label="Tarjeta de socio de WestSide Premium">
+            <!-- Poste de barbero -->
+            <svg class="member-pole" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.3" stroke-linecap="round" aria-hidden="true">
+              <defs>
+                <clipPath id="memberPoleClip"><rect x="8.6" y="5.6" width="6.8" height="12.8" rx="3.4" /></clipPath>
+              </defs>
+              <rect x="8.6" y="5.6" width="6.8" height="12.8" rx="3.4" />
+              <g clip-path="url(#memberPoleClip)" stroke-width="1.05">
+                <path d="M6.5 11.4 17.5 4.9" /><path d="M6.5 15.4 17.5 8.9" /><path d="M6.5 19.4 17.5 12.9" />
+              </g>
+              <path d="M6.6 3.9h10.8M6.6 20.1h10.8" />
+            </svg>
+
+            <p class="member-id">
+              <span class="member-brand">WestSide</span>
+              <span class="member-tier">Premium</span>
+            </p>
+
+            <!-- Navaja de afeitar, en líneas finas -->
+            <svg class="member-razor" viewBox="0 0 170 48" fill="none" stroke="currentColor"
+                 stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 30C32 13 71 10 97 16v8C70 19 35 23 8 34Z" />
+              <path d="M104 17l54 10c4 .8 4 7 0 7.8l-54-9.6Z" />
+              <circle cx="100.5" cy="20.5" r="2.4" />
+            </svg>
+          </div>
         </div>
       </div>
     </div>
