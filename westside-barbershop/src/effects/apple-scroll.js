@@ -5,7 +5,7 @@
    1) Parallax 3D del hero: la imagen vive en un plano trasero
       (perspective + translateZ en CSS) y se desplaza a distinta
       velocidad que el scroll (transform, nunca top/left).
-   2) Escena sticky (#nosotros): la sección se fija y las frases
+   2) Escena sticky (#premium): la sección se fija y las frases
       aparecen palabra a palabra al ritmo del scroll.
    3) Clip-path reveal de los títulos [data-clip].
    4) Fallback total con prefers-reduced-motion y modo suave en
@@ -73,7 +73,7 @@ export function initAppleScroll() {
   }
 
   /* ---------- estado compartido de la escena sticky ---------- */
-  const scene = document.getElementById("nosotros-scene");
+  const scene = document.getElementById("premium-scene");
   const lines = [];
   // La escena sticky también en móvil: es el efecto firma de la página.
   // Solo se desactiva con reduced-motion o pantallas muy bajas.

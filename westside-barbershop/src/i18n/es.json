@@ -3,9 +3,8 @@
     "description": "Barbería en Lleida. El corte que te define: fades de precisión, diseños freestyle, barba y cejas. Asesoría de imagen gratuita. Reserva tu cita por WhatsApp."
   },
   "nav": {
-    "services": "Servicios",
     "premium": "Premium",
-    "about": "Nosotros",
+    "services": "Servicios",
     "team": "Equipo",
     "work": "Trabajos",
     "reviews": "Opiniones",
@@ -19,6 +18,17 @@
     "ctaSecondary": "Hazte Premium",
     "reelPoster": "Ver el reel",
     "reelFallback": "¿No se ve el vídeo? Ábrelo en Instagram"
+  },
+  "premium": {
+    "title": "WestSide Premium",
+    "line1": "Tu corte siempre al día, sin acordarte de pedir cita cada mes.",
+    "line2": "Los mismos barberos, el mismo trato, cada vez que entras por la puerta.",
+    "line3": "Tu barbería de confianza, con una suscripción mensual.",
+    "includesTitle": "Lo que incluye",
+    "include1": "Cortes ilimitados de lunes a jueves",
+    "include2": "Uso personal: el servicio es intransferible",
+    "cta": "Hazte Premium",
+    "fine": "Suscripción mensual. Verás el precio y las condiciones antes de pagar."
   },
   "services": {
     "title": "Servicios",
@@ -42,28 +52,10 @@
     "freeNote": "Leemos tu rostro, tu pelo y tu rollo antes de tocar la máquina.",
     "cta": "Reserva tu cita por WhatsApp"
   },
-  "premium": {
-    "title": "WestSide Premium · Suscripción mensual",
-    "price": "45 €",
-    "period": "al mes",
-    "lead": "Cortes ilimitados de lunes a jueves.",
-    "perk1": "Cortes ilimitados",
-    "perk2": "De lunes a jueves",
-    "perk3": "Uso personal",
-    "cta": "Suscríbete",
-    "fine": "Servicio intransferible. Pago mensual, hasta que lo canceles."
-  },
   "app": {
     "title": "Reserva desde la app",
     "lead": "Escanea el QR o pulsa el botón para elegir barbero, día y hora.",
     "cta": "Abrir la app"
-  },
-  "about": {
-    "title": "Nosotros",
-    "line1": "El corte es oficio, no trámite.",
-    "line2": "Cada fade al milímetro y cada línea a pulso: estilo urbano trabajado con calma y con la música puesta.",
-    "line3": "Westside es el punto de encuentro de Lleida para los que cuidan su imagen. Entra con una idea, sal con tu sello.",
-    "cta": "Síguenos en Instagram"
   },
   "team": {
     "title": "El equipo",

@@ -3,9 +3,8 @@
     "description": "Barberia a Lleida. El tall que et defineix: fades de precisió, dissenys freestyle, barba i celles. Assessoria d'imatge gratuïta. Reserva la teva cita per WhatsApp."
   },
   "nav": {
-    "services": "Serveis",
     "premium": "Premium",
-    "about": "Nosaltres",
+    "services": "Serveis",
     "team": "Equip",
     "work": "Feines",
     "reviews": "Opinions",
@@ -19,6 +18,17 @@
     "ctaSecondary": "Fes-te Premium",
     "reelPoster": "Veure el reel",
     "reelFallback": "No es veu el vídeo? Obre'l a Instagram"
+  },
+  "premium": {
+    "title": "WestSide Premium",
+    "line1": "El teu tall sempre al dia, sense haver de recordar demanar cita cada mes.",
+    "line2": "Els mateixos barbers, el mateix tracte, cada vegada que entres per la porta.",
+    "line3": "La teva barberia de confiança, amb una subscripció mensual.",
+    "includesTitle": "Què inclou",
+    "include1": "Talls il·limitats de dilluns a dijous",
+    "include2": "Ús personal: el servei és intransferible",
+    "cta": "Fes-te Premium",
+    "fine": "Subscripció mensual. Veuràs el preu i les condicions abans de pagar."
   },
   "services": {
     "title": "Serveis",
@@ -42,28 +52,10 @@
     "freeNote": "Llegim el teu rostre, el teu cabell i el teu rotllo abans de tocar la màquina.",
     "cta": "Reserva la teva cita per WhatsApp"
   },
-  "premium": {
-    "title": "WestSide Premium · Subscripció mensual",
-    "price": "45 €",
-    "period": "al mes",
-    "lead": "Talls il·limitats de dilluns a dijous.",
-    "perk1": "Talls il·limitats",
-    "perk2": "De dilluns a dijous",
-    "perk3": "Ús personal",
-    "cta": "Subscriu-t'hi",
-    "fine": "Servei intransferible. Pagament mensual, fins que el cancel·lis."
-  },
   "app": {
     "title": "Reserva des de l'app",
     "lead": "Escaneja el QR o prem el botó per triar barber, dia i hora.",
     "cta": "Obrir l'app"
-  },
-  "about": {
-    "title": "Nosaltres",
-    "line1": "El tall és ofici, no tràmit.",
-    "line2": "Cada fade al mil·límetre i cada línia a pols: estil urbà treballat amb calma i amb la música posada.",
-    "line3": "Westside és el punt de trobada de Lleida per als que cuiden la seva imatge. Entra amb una idea, surt amb el teu segell.",
-    "cta": "Segueix-nos a Instagram"
   },
   "team": {
     "title": "L'equip",

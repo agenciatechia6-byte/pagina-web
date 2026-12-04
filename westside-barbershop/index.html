@@ -82,9 +82,8 @@
       <a href="#hero" class="font-display text-xl tracking-tight" aria-label="WESTSIDE, inicio">WESTSIDE</a>
 
       <nav class="ml-auto hidden items-center gap-5 text-sm text-paper/70 lg:flex lg:gap-6" aria-label="Secciones">
-        <a class="transition-colors hover:text-paper" href="#servicios" data-i18n="nav.services">Servicios</a>
         <a class="transition-colors hover:text-paper" href="#premium" data-i18n="nav.premium">Premium</a>
-        <a class="transition-colors hover:text-paper" href="#nosotros" data-i18n="nav.about">Nosotros</a>
+        <a class="transition-colors hover:text-paper" href="#servicios" data-i18n="nav.services">Servicios</a>
         <a class="transition-colors hover:text-paper" href="#equipo" data-i18n="nav.team">Equipo</a>
         <a class="transition-colors hover:text-paper" href="#trabajos" data-i18n="nav.work">Trabajos</a>
         <a class="transition-colors hover:text-paper" href="#opiniones" data-i18n="nav.reviews">Opiniones</a>
@@ -116,9 +115,8 @@
 
     <!-- Menú desplegable móvil -->
     <nav id="mobileMenu" class="nav-mobile lg:hidden" aria-label="Menú" hidden>
-      <a href="#servicios" class="nav-mobile-link" data-i18n="nav.services">Servicios</a>
       <a href="#premium" class="nav-mobile-link" data-i18n="nav.premium">Premium</a>
-      <a href="#nosotros" class="nav-mobile-link" data-i18n="nav.about">Nosotros</a>
+      <a href="#servicios" class="nav-mobile-link" data-i18n="nav.services">Servicios</a>
       <a href="#equipo" class="nav-mobile-link" data-i18n="nav.team">Equipo</a>
       <a href="#trabajos" class="nav-mobile-link" data-i18n="nav.work">Trabajos</a>
       <a href="#opiniones" class="nav-mobile-link" data-i18n="nav.reviews">Opiniones</a>
@@ -212,6 +210,41 @@
     </div>
   </section>
 
+  <!-- ================= WESTSIDE PREMIUM =================
+       Hereda la escena sticky que tenia Nosotros: la seccion se fija y las
+       frases aparecen palabra a palabra al ritmo del scroll. Va la primera
+       tras la portada porque es la que mas debe destacar. -->
+  <section id="premium" class="scroll-mt-20 border-y border-line bg-surface">
+    <div class="sticky-scene mx-auto max-w-[1200px] px-5 py-24" id="premium-scene">
+      <div class="sticky-stage">
+        <div class="grid items-center gap-10 lg:grid-cols-[1fr_360px]">
+          <div>
+            <h2 class="font-display text-[clamp(2.2rem,8vw,4.5rem)] uppercase leading-none tracking-tight" data-clip data-i18n="premium.title">WestSide Premium</h2>
+            <p class="ws-line mt-6 max-w-2xl text-lg text-paper/80" data-words data-i18n="premium.line1">Tu corte siempre al día, sin acordarte de pedir cita cada mes.</p>
+            <p class="ws-line mt-4 max-w-2xl text-paper/60" data-words data-i18n="premium.line2">Los mismos barberos, el mismo trato, cada vez que entras por la puerta.</p>
+            <p class="ws-line mt-4 max-w-2xl text-paper/60" data-words data-i18n="premium.line3">Tu barbería de confianza, con una suscripción mensual.</p>
+
+            <div class="ws-cta mt-8">
+              <p class="premium-includes-title" data-i18n="premium.includesTitle">Lo que incluye</p>
+              <ul class="premium-includes">
+                <li class="premium-include" data-i18n="premium.include1">Cortes ilimitados de lunes a jueves</li>
+                <li class="premium-include" data-i18n="premium.include2">Uso personal: el servicio es intransferible</li>
+              </ul>
+
+              <a class="btn-premium mt-8" href="https://buy.stripe.com/aFa7sEfewfpi0Kz0ApaAw02"
+                 target="_blank" rel="noopener noreferrer" data-i18n="premium.cta">Hazte Premium</a>
+              <p class="premium-fine" data-i18n="premium.fine">Suscripción mensual. Verás el precio y las condiciones antes de pagar.</p>
+            </div>
+          </div>
+          <!-- El equipo en accion -->
+          <img src="assets/img/hero/hero-02.webp" alt="Barbero de WestSide dando el acabado a un corte"
+               loading="lazy" width="1800" height="2396" data-reveal="tilt"
+               class="hidden rounded-2xl border border-line object-cover shadow-[0_24px_70px_rgba(0,0,0,0.55)] lg:block" />
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= SERVICIOS ================= -->
   <section id="servicios" class="mx-auto max-w-[1200px] scroll-mt-20 px-5 py-24">
     <h2 class="font-display text-[clamp(2.2rem,8vw,4.5rem)] uppercase leading-none tracking-tight" data-clip data-i18n="services.title">Servicios</h2>
@@ -276,37 +309,6 @@
     </div>
   </section>
 
-  <!-- ================= WESTSIDE PREMIUM · SUSCRIPCIÓN MENSUAL =================
-       Panel invertido (fondo paper sobre la página ink): es el contraste más
-       fuerte posible sin salirse de la paleta, así que destaca sobre el resto
-       sin introducir colores nuevos. No va a sangre para que la línea de
-       trazado, que es blanca y corre por el canalón, siga viéndose. -->
-  <section id="premium" class="mx-auto max-w-[1200px] scroll-mt-20 px-5 py-24">
-    <div class="premium-panel" data-reveal="zoom">
-      <h2 class="premium-title" data-i18n="premium.title">WestSide Premium · Suscripción mensual</h2>
-
-      <p class="premium-price">
-        <span class="premium-amount" data-i18n="premium.price">45&nbsp;€</span>
-        <span class="premium-period" data-i18n="premium.period">al mes</span>
-      </p>
-
-      <p class="premium-lead" data-i18n="premium.lead">
-        Cortes ilimitados de lunes a jueves.
-      </p>
-
-      <ul class="premium-perks">
-        <li class="premium-perk" data-i18n="premium.perk1">Cortes ilimitados</li>
-        <li class="premium-perk" data-i18n="premium.perk2">De lunes a jueves</li>
-        <li class="premium-perk" data-i18n="premium.perk3">Uso personal</li>
-      </ul>
-
-      <a class="btn-premium" href="https://buy.stripe.com/aFa7sEfewfpi0Kz0ApaAw02"
-         target="_blank" rel="noopener noreferrer" data-i18n="premium.cta">Suscríbete</a>
-
-      <p class="premium-fine" data-i18n="premium.fine">Servicio intransferible. Pago mensual, hasta que lo canceles.</p>
-    </div>
-  </section>
-
   <!-- ================= RESERVA DESDE LA APP =================
        El QR es un SVG propio en public/img (no depende de ningún servicio
        externo) y va sobre blanco con margen blanco, que es la zona de
@@ -325,34 +327,6 @@
       <div class="app-qr">
         <img src="img/qr-yeasy.svg" width="320" height="320" loading="lazy"
              alt="Código QR que abre la página de reservas de WestSide en Yeasy" />
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= NOSOTROS ================= -->
-  <!-- Escena sticky tipo Apple: en desktop la sección se queda fija mientras
-       las frases aparecen palabra a palabra al ritmo del scroll. En móvil y
-       con prefers-reduced-motion fluye como una sección normal. -->
-  <section id="nosotros" class="scroll-mt-20 border-y border-line bg-surface">
-    <div class="sticky-scene mx-auto max-w-[1200px] px-5 py-24" id="nosotros-scene">
-      <div class="sticky-stage">
-        <div class="grid items-center gap-10 lg:grid-cols-[1fr_360px]">
-          <div>
-            <h2 class="font-display text-[clamp(2.2rem,8vw,4.5rem)] uppercase leading-none tracking-tight" data-clip data-i18n="about.title">Nosotros</h2>
-            <p class="ws-line mt-6 max-w-2xl text-lg text-paper/80" data-words data-i18n="about.line1">El corte es oficio, no trámite.</p>
-            <p class="ws-line mt-4 max-w-2xl text-paper/60" data-words data-i18n="about.line2">Cada fade al milímetro y cada línea a pulso: estilo urbano trabajado con calma y con la música puesta.</p>
-            <p class="ws-line mt-4 max-w-2xl text-paper/60" data-words data-i18n="about.line3">Westside es el punto de encuentro de Lleida para los que cuidan su imagen. Entra con una idea, sal con tu sello.</p>
-            <div class="ws-cta mt-8">
-              <a class="btn-outline" href="https://www.instagram.com/westside_barbershop.es/" target="_blank" rel="noopener" data-i18n="about.cta">
-                Síguenos en Instagram
-              </a>
-            </div>
-          </div>
-          <!-- El equipo en acción -->
-          <img src="assets/img/hero/hero-02.webp" alt="Barbero de WestSide dando el acabado a un corte"
-               loading="lazy" width="1800" height="2396" data-reveal="tilt"
-               class="hidden rounded-2xl border border-line object-cover shadow-[0_24px_70px_rgba(0,0,0,0.55)] lg:block" />
-        </div>
       </div>
     </div>
   </section>

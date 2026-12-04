@@ -90,46 +90,23 @@ body {
   @apply rounded-xl border border-line bg-surface2 p-6;
 }
 
-/* ============ WestSide Premium (suscripción mensual) ============ */
-/* Invertimos ink/paper: con una paleta de dos colores, el contraste invertido
-   es lo que más llama la atención sin inventar un color nuevo. */
-.premium-panel {
-  @apply rounded-2xl border border-paper bg-paper px-6 py-14 text-center text-ink sm:px-10 sm:py-20;
+/* ============ WestSide Premium ============ */
+/* Lista de lo que incluye y letra pequeña, sobre el fondo oscuro de la sección. */
+.premium-includes-title {
+  @apply text-xs font-semibold uppercase tracking-widest text-paper/50;
 }
-/* El foco global es blanco: sobre el panel claro sería invisible. */
-.premium-panel :focus-visible {
-  outline-color: var(--color-ink);
+.premium-includes {
+  @apply mt-3 flex flex-col gap-2;
 }
-.premium-title {
-  @apply mx-auto max-w-4xl font-display text-[clamp(1.9rem,6.5vw,4.25rem)] uppercase leading-[0.95] tracking-tight;
-  text-wrap: balance;
+.premium-include {
+  @apply relative pl-5 text-base text-paper/80 before:absolute before:left-0 before:top-[0.65em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-paper;
 }
-/* El precio es el gancho: mismo tratamiento que los precios de Servicios
-   (font-display), pero a tamaño de titular. */
-.premium-price {
-  @apply mt-7 flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1;
-}
-.premium-amount {
-  @apply font-display text-[clamp(3.25rem,13vw,6.5rem)] leading-none tracking-tight;
-}
-.premium-period {
-  @apply text-sm font-semibold uppercase tracking-widest text-ink/60;
-}
-.premium-lead {
-  @apply mx-auto mt-6 max-w-md text-base leading-relaxed text-ink/70 sm:text-lg;
-}
-.premium-perks {
-  @apply mx-auto mt-7 flex max-w-lg flex-wrap justify-center gap-2;
-}
-.premium-perk {
-  @apply rounded-full border border-ink/25 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-ink/70;
-}
-/* Letra pequeña: opacidad mínima /60 para que mantenga contraste AA. */
-.premium-fine {
-  @apply mx-auto mt-6 max-w-sm text-xs leading-relaxed text-ink/60;
-}
+/* Botón principal de la sección: el más grande fuera de la portada. */
 .btn-premium {
-  @apply mt-9 inline-flex min-h-14 max-w-full items-center justify-center rounded-full bg-ink px-10 text-base font-semibold uppercase tracking-wide text-paper transition-transform duration-200 hover:scale-[1.04] active:scale-95 sm:px-14;
+  @apply inline-flex min-h-14 items-center justify-center rounded-full bg-paper px-10 text-base font-semibold uppercase tracking-wide text-ink shadow-[0_12px_44px_rgba(250,250,250,0.22)] transition-transform duration-200 hover:scale-[1.04] active:scale-95;
+}
+.premium-fine {
+  @apply mt-4 max-w-sm text-xs leading-relaxed text-paper/55;
 }
 
 /* ============ Reserva desde la app (QR) ============ */
@@ -438,7 +415,7 @@ body {
   to { transform: scale(1.08); }
 }
 
-/* ============ AppleScroll: escena sticky (#nosotros) ============ */
+/* ============ AppleScroll: escena sticky (#premium) ============ */
 .sticky-scene.pinned {
   padding-top: 0;
   padding-bottom: 0;
